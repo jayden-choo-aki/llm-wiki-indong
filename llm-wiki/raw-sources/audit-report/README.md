@@ -4,7 +4,7 @@ series_name: audit-report
 entity: 주식회사 인동어패럴 / 주식회사 인동에프엔
 period: FY2005 ~ FY2025
 captured_at: 2026-05-25
-imported_from: /Users/aki/Projects/ceo-report/docs/audit-report/version-md
+imported_from: ~/Projects/ceo-report/docs/audit-report/version-md
 tags: [audit-report, financial-statement, indong, indong-fn, indong-apparel]
 naming_convention: "audit-report-fy<YYYY>.md (개별) / audit-report-consolidated-fy<YYYY>.md (연결)"
 ---
@@ -75,7 +75,7 @@ sources:
 
 ## 주의
 
-- 원본은 `/Users/aki/Projects/ceo-report/docs/audit-report/version-md/`에 있음. 이곳 사본은 append-only.
+- 원본은 `~/Projects/ceo-report/docs/audit-report/version-md/`에 있음. 이곳 사본은 append-only.
 - 원본 위치에서 수정·재변환이 있어도 이 시리즈는 자동 동기화되지 않음. 재인제스트 필요.
 - **FY2020 (`audit-report-fy2020.md`)** 만 PDF에서 자동 추출한 원시 텍스트 기반(`pdftotext -layout`). 표·들여쓰기는 고정폭 정렬로 보존되어 있으나 마크다운 헤더·표 변환은 안 됨. 인제스트 시 다른 회기와 동일 수준으로 정제 권장.
-- FY2020 PDF 원본: `/Users/aki/Projects/ceo-report/docs/audit-report/version-pdf/[인동에프엔]감사보고서(2021.03.31).pdf` (46p, 감사보고서일 2021.03.23, 감사인 삼정회계법인).
+- FY2020 PDF 원본: `~/Projects/ceo-report/docs/audit-report/version-pdf/[인동에프엔]감사보고서(2021.03.31).pdf` (46p, 감사보고서일 2021.03.23, 감사인 삼정회계법인).

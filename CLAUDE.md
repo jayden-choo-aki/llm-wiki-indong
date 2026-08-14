@@ -39,4 +39,4 @@
 
 ---
 
-상위 `/Users/aki/Projects/CLAUDE.md`의 공통 규칙(폴더 구조 가이드, GitHub 동기화 가이드, planning/verification 가이드 등)이 자동 적용됨.
+상위 `~/Projects/CLAUDE.md`의 공통 규칙(폴더 구조 가이드, GitHub 동기화 가이드, planning/verification 가이드 등)이 자동 적용됨.
